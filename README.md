@@ -1,0 +1,1 @@
+Using a 9-pixel median filter based on a 3x3 matrix, edge processing is performed by determining edge coordinates, and a noise filtering threshold is added. Evaluation is based on parameters SSIM (38.09 dB) and PSNR (0.9791). These parameters can be improved by adjusting the threshold and using different filtering and edge processing algorithms.
